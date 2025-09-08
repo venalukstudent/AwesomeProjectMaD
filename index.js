@@ -3,7 +3,8 @@
  */
 
 import {AppRegistry} from 'react-native';
+import exercise3 from './exercise3';
 import App from './App';
 import {name as appName} from './app.json';
 
-AppRegistry.registerComponent(appName, () => App);
+AppRegistry.registerComponent(appName, () => exercise3);
