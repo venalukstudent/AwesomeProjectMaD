@@ -54,7 +54,7 @@ const Exercise4 = () => {
                 styles.input,
                 focusedInput === 'password' && styles.inputFocused,
               ]}
-              placeholder="Masukkan password anda"
+              placeholder="Masukkan password kamu"
               placeholderTextColor="#A0A0A0"
               value={password}
               onChangeText={setPassword}
