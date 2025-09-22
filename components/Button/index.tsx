@@ -9,6 +9,7 @@ interface ButtonProps {
   textStyle?: object;
   disabled?: boolean;
   activeOpacity?: number;
+  onSignIn?: () => void; // Tambahan prop untuk callback tambahan
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -19,6 +20,7 @@ const Button: React.FC<ButtonProps> = ({
   textStyle,
   disabled = false,
   activeOpacity = 0.8,
+  onSignIn,
 }) => {
   const getButtonStyle = () => {
     switch (variant) {
@@ -32,6 +34,13 @@ const Button: React.FC<ButtonProps> = ({
         return styles.appleButton;
       default:
         return styles.primaryButton;
+    }
+  };
+
+  const handlePress = () => {
+    onPress(); // Panggil fungsi utama
+    if (onSignIn) {
+      onSignIn(); // Panggil fungsi tambahan jika ada
     }
   };
 
@@ -58,7 +67,7 @@ const Button: React.FC<ButtonProps> = ({
         style,
         disabled && styles.disabledButton,
       ]}
-      onPress={onPress}
+      onPress={handlePress}
       activeOpacity={activeOpacity}
       disabled={disabled}>
       <Text style={[styles.baseButtonText, getTextStyle(), textStyle]}>

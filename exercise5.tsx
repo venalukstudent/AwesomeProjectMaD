@@ -7,22 +7,21 @@ import Title from './components/Title';
 const Exercise5 = () => {
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
+  const [title, SetTitle] = useState('');
 
-  const handleLogin = () => {
-    console.log('Login dengan:', {username, password});
+  // Fungsi callback tambahan
+  const onSignIn = () => {
+    SetTitle('Welcome');
+    console.log(title);
   };
 
-  const handleGoogleSignIn = () => {
-    console.log('Sign in with Google');
-  };
+  const handleLogin = () => {};
 
-  const handleFacebookSignIn = () => {
-    console.log('Sign in with Facebook');
-  };
+  const handleGoogleSignIn = () => {};
 
-  const handleAppleSignIn = () => {
-    console.log('Sign in with Apple');
-  };
+  const handleFacebookSignIn = () => {};
+
+  const handleAppleSignIn = () => {};
 
   return (
     <View style={styles.container}>
@@ -79,18 +78,21 @@ const Exercise5 = () => {
               title="Sign in with Google"
               onPress={handleGoogleSignIn}
               variant="google"
+              onSignIn={onSignIn}
             />
 
             <Button
               title="Sign in with Facebook"
               onPress={handleFacebookSignIn}
               variant="facebook"
+              onSignIn={onSignIn}
             />
 
             <Button
               title="Sign in with Apple"
               onPress={handleAppleSignIn}
               variant="apple"
+              onSignIn={onSignIn}
             />
           </View>
 
