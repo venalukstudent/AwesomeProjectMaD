@@ -7,7 +7,8 @@ import exercise4 from './exercise4';
 import exercise5 from './exercise5';
 import exercise6 from './exercise6';
 import exercise3 from './exercise3';
+import flexbox from './flexbox';
 import App from './App';
 import {name as appName} from './app.json';
 
-AppRegistry.registerComponent(appName, () => exercise6);
+AppRegistry.registerComponent(appName, () => flexbox);
