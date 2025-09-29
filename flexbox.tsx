@@ -22,7 +22,7 @@ export default Flexbox;
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1 / 2,
+    flex: 1 / 6,
     flexDirection: 'row',
     backgroundColor: 'yellow',
   },
